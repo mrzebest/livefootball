@@ -1,0 +1,15 @@
+version: 2
+
+sources:
+  - name: source
+    schema: source
+    tables:
+      - name: ex_matches
+        description: "Events Kafka (live+replay) chargés depuis JSONL GCS"
+        columns:
+          - name: ingested_at
+          - name: match_id
+          - name: source
+          - name: mode
+          - name: payload
+          - name: kafka
