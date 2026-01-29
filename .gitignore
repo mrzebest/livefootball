@@ -1,0 +1,9 @@
+# dbt
+target/
+dbt_packages/
+logs/
+
+# virtual env
+venv/
+.venv/
+env/
